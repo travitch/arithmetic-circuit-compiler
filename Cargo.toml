@@ -1,0 +1,14 @@
+[package]
+name = "zk-calculator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.6.7", features = ["derive"] }
+env_logger = "0.11"
+log = "0.4"
+typst = "0.15"
+typst-assets = { version = "0.15", features = ["fonts"] }
+typst-layout = "0.15"
+typst-svg = "0.15"
